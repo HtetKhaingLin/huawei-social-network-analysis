@@ -1,0 +1,4 @@
+platform,min_degree,median_degree,max_degree,mean_normalized_harmonic
+Facebook,64,100.0,127,0.5501968635301969
+Twitter,445,500.0,545,0.7505655655655656
+Instagram,2,10.0,20,0.3233104771438105
