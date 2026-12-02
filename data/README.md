@@ -1,9 +1,48 @@
-# Source data
+# Data Source
 
-Download [Huawei Social Network Data](https://www.kaggle.com/datasets/andrewlucci/huawei-social-network-data) and extract the original workbooks into `data/raw/`:
+## Huawei Social Network Data
 
-- `Facebook_Data.xlsx`
-- `Twitter_Data.xlsx`
-- `Instagram_Data.xlsx`
+- Author: Andrew Lucci
+- Platform: Kaggle
+- Published: May 2018
+- Reported license: CC BY-NC-SA 4.0
+  (verify on the original dataset page)
 
-Each workbook contains a 1,000 × 1,000 binary adjacency matrix plus row/column identifiers. The supplied matrices are symmetric and have no self-loops. The repository excludes raw data and names because the redistribution terms and provenance of individual labels have not been independently verified. Refer to the source for terms and context. Use the `HUAWEI_DATA_DIR` environment variable if the files are stored elsewhere.
+## Original Dataset
+
+https://www.kaggle.com/datasets/andrewlucci/huawei-social-network-data/data
+
+## Required Files
+
+- Facebook_Data.xlsx
+- Twitter_Data.xlsx
+- Instagram_Data.xlsx
+
+## Dataset Structure
+
+Each dataset contains a 1,000 × 1,000 binary
+adjacency matrix representing network connections.
+
+Data validation confirmed that all three matrices
+are symmetric. The revised analysis therefore
+uses undirected graphs.
+
+## Data Acquisition
+
+1. Download the datasets from the original Kaggle page.
+2. Extract the Excel files.
+3. Place the files in the data/raw/ directory.
+
+## Privacy and Attribution
+
+Raw datasets are not redistributed in this repository.
+
+All credit for the original dataset belongs to
+its respective creator.
+
+This independent academic portfolio project is
+not affiliated with or commissioned by Huawei.
+
+Published results describe the supplied datasets
+and are not representative of the entire social
+media platforms.
